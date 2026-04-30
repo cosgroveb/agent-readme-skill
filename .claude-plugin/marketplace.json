@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-readme-skill",
+  "metadata": {
+    "description": "README writing skill that verifies repo facts before drafting or reviewing."
+  },
+  "owner": {
+    "name": "Brian Cosgrove",
+    "email": "cosgroveb@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "agent-readme-skill",
+      "description": "README writing skill that verifies repo facts before drafting or reviewing.",
+      "author": {
+        "name": "Brian Cosgrove",
+        "email": "cosgroveb@gmail.com"
+      },
+      "source": "./",
+      "category": "development",
+      "tags": ["readme", "documentation", "writing"]
+    }
+  ]
+}
